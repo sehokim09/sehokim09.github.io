@@ -1,13 +1,13 @@
 # News items, newest first. The home page shows the first 3.
 # Add an item by copying the block below to the top of the list.
 #
-# - date: "Nov 2026"
-  text: "Dr. Kim has been awarded NASA's Early Career Investigator Program in Earth Science (ECIP-ES) as Principal Investigator for the project \"Quantifying the Precision and Coverage of Tsunami Ionospheric Observations Using Vessel-to-LEO VHF Faraday Rotation.\""
-  link: "/research/#ionosphere"
-
-- date: "Nov 2026"           # shown as written
+# - date: "Nov 2026"           # shown as written
 #   text: "Short news headline — paper accepted, launch, award, talk."
 #   link: "https://..."        # optional
+
+- date: "Nov 2026"
+  text: "Dr. Kim has been awarded NASA's Early Career Investigator Program in Earth Science (ECIP-ES) as Principal Investigator for the project \"Quantifying the Precision and Coverage of Tsunami Ionospheric Observations Using Vessel-to-LEO VHF Faraday Rotation.\""
+  link: "/research/#ionosphere"
 
 - date: "Nov 2026"
   text: "We're recruiting two Ph.D. students to start in Fall 2027, in ionospheric remote sensing and root-zone soil moisture remote sensing. Apply by December 1."
